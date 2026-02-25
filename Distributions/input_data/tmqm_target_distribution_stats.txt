@@ -1,0 +1,26 @@
+Distribution Statistics for tmQM Targets
+=======================================
+
+E_tot (atom-reference-corrected):
+  Mean: 1.034716
+  Standard Deviation: 0.731965
+  Interquartile Range (IQR): 0.924485
+  Skewness: 0.960033
+  Kurtosis: 2.981455
+  Minimum: -1.196381
+  Maximum: 9.846823
+  10th Percentile: 0.197271
+  90th Percentile: 1.974923
+  Range: 11.043205
+
+ΔE (DFT - xTB):
+  Mean: 0.048956
+  Standard Deviation: 0.251033
+  Interquartile Range (IQR): 0.208141
+  Skewness: -0.417610
+  Kurtosis: 6.748117
+  Minimum: -2.149030
+  Maximum: 5.312251
+  10th Percentile: -0.197570
+  90th Percentile: 0.397090
+  Range: 7.461281

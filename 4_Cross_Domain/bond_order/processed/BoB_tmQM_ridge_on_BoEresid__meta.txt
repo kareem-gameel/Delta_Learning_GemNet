@@ -1,0 +1,9 @@
+dataset: tmQM
+source_csv: /Users/kareem/PycharmProjects/deltaML_Paper/4_Cross_Domain/fitting_BoE/processed/tmQM__BoE_tmQM_ridge__pred_and_residual.csv
+target: E_resid_BoE_tmQM
+model: BoB ridge (standardize bond-count features + alpha selected by CV MAE)
+bond_vocab: {1,2,3,ar,un}
+mapping: am->1, un preserved
+alpha_selected: 0.0006951927961775605
+n_samples: 71032
+n_features: 4950

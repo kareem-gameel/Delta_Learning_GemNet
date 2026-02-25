@@ -1,0 +1,12 @@
+deltaML training on continent/island split with default GemNet parameters 2025-06-19-22-16-32
+- Stopped at 41 epochs
+----------------------------------------
+
+deltaML training on target OOD with matching mol_ids with totE training 2025-07-15-13-27-28
+test set predictions are generated in 2025-07-18-12-42-40/is2re_predictions.npz
+
+----------------------------------------
+BoE residuals training using high degree 2025-08-12-16-11-44
+BoE residuals training using low degree  2025-08-18-09-43-28
+----------------------------------------
+

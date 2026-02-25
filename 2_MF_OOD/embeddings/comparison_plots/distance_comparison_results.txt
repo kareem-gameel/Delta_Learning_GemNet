@@ -1,0 +1,18 @@
+Latent Distance Comparison Results
+==================================
+
+Centroid Distance:
+  ΔE   mean = 45.5747, std = 18.7471
+  totE mean = 44.6177, std = 22.1299
+  Mann-Whitney U = 1086190.00, p-value = 0.0000
+
+Nearest Neighbor Distance:
+  ΔE   mean = 20.3569, std = 5.8396
+  totE mean = 19.6213, std = 4.0284
+  Mann-Whitney U = 1041060.00, p-value = 0.0081
+
+5-Nearest Neighbors Distance:
+  ΔE   mean = 22.2883, std = 5.9279
+  totE mean = 20.9409, std = 4.3385
+  Mann-Whitney U = 1130672.00, p-value = 0.0000
+

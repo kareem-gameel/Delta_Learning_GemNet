@@ -1,0 +1,51 @@
+dataset: tmQM + QM9 (merged)
+target: reference_corrected_energy (Eh)
+model: BoE ridge (standardize counts + RidgeCV)
+alpha_selected: 1e-06
+n_samples: 201849
+n_features: 44
+feature_columns:
+  nAg
+  nAs
+  nAu
+  nB
+  nBr
+  nC
+  nCd
+  nCl
+  nCo
+  nCr
+  nCu
+  nF
+  nFe
+  nH
+  nHf
+  nHg
+  nI
+  nIr
+  nLa
+  nMn
+  nMo
+  nN
+  nNb
+  nNi
+  nO
+  nOs
+  nP
+  nPd
+  nPt
+  nRe
+  nRh
+  nRu
+  nS
+  nSc
+  nSe
+  nSi
+  nTa
+  nTc
+  nTi
+  nV
+  nW
+  nY
+  nZn
+  nZr
